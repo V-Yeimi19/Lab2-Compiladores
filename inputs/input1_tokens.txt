@@ -1,0 +1,11 @@
+Iniciando Scanner para archivo: inputs/input1.txt
+
+TOKEN(NUM, "2")
+TOKEN(DIV, "/")
+TOKEN(NUM, "3")
+TOKEN(POW, "**")
+TOKEN(NUM, "2")
+TOKEN(END)
+
+Scanner exitoso
+

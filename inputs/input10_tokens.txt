@@ -1,0 +1,14 @@
+Iniciando Scanner para archivo: inputs/input10.txt
+
+TOKEN(NUM, "2")
+TOKEN(POW, "**")
+TOKEN(NUM, "5")
+TOKEN(PLUS, "+")
+TOKEN(ID, "sqrt")
+TOKEN(LPAREN, "(")
+TOKEN(NUM, "5")
+TOKEN(RPAREN, ")")
+TOKEN(END)
+
+Scanner exitoso
+

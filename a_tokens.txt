@@ -1,0 +1,11 @@
+Iniciando Scanner para archivo: ./a.out
+
+TOKEN(MUL, "*")
+TOKEN(MUL, "*")
+TOKEN(NUM, "5")
+TOKEN(PLUS, "+")
+TOKEN(ERR, "s")
+Caracter invalido
+
+Scanner no exitoso
+
